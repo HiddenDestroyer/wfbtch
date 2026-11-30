@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+/build/
+/dist/
+quantlab/build/
+__cmake_systeminformation/
+packaging/linux/.cache/
+*.db
+*.db-wal
+*.db-shm
+*.user
+.openinfer-test/
+quantlab/quantlab
+quantlab/quantlab.exe
